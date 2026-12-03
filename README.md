@@ -26,3 +26,12 @@ The project is currently under development.
 The project is ready for testing.
 
 Learning git pull and git clone.
+
+## GitHub Collaboration
+
+Learning how developers collaborate using GitHub.
+
+- Feature branches
+- Pull Requests
+- Code reviews
+- Merging changes
