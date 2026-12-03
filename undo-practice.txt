@@ -1,5 +1,2 @@
-This is my second version.
-Practising the Git staging area.
-
-
-This line will be reverted.
+This is my first version.
+Learning Git undo commands.
