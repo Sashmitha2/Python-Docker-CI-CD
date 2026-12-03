@@ -1,7 +1,5 @@
-# Git Practice Project
-Learning Git and GitHub for DevOps
-Topics:
-- Git basics
-- Branching
-- CI/CD
-- Docker
+# What I am learning
+- Git repositories
+- GitHub remote repositories
+- Git push and pull
+Git branch
