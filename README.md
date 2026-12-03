@@ -19,3 +19,7 @@ Learning how to create branches and merge changes.
 - Create branches
 - Switch branches
 - Merge branches
+
+## Project Status
+
+The project is ready for testing.
