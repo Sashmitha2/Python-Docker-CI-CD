@@ -11,3 +11,11 @@ Learning Git and GitHub for DevOps.
 - Git push and pull
 - Git branching
 - Git commits
+
+## Git Branching
+
+Learning how to create branches and merge changes.
+
+- Create branches
+- Switch branches
+- Merge branches
