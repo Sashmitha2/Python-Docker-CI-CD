@@ -23,3 +23,4 @@ Learning how to create branches and merge changes.
 ## Project Status
 
 The project is currently under development.
+The project is ready for testing.
