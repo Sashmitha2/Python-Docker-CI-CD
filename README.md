@@ -1,6 +1,8 @@
-# Git Practice Project
+# Git Practice 
 
 Learning Git and GitHub for DevOps.
+
+
 
 ## What I am learning
 
