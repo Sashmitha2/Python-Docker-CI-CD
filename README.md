@@ -24,3 +24,5 @@ Learning how to create branches and merge changes.
 
 The project is currently under development.
 The project is ready for testing.
+
+Learning git pull and git clone.
