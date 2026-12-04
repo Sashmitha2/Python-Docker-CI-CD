@@ -1,2 +1,5 @@
 Learning Git collaboration.
 Practising remote branches and tracking.
+
+Your original repository's change.
+Another developer has contributed to this branch.
