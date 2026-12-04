@@ -1,5 +1,3 @@
-Learning Git collaboration.
-Practising remote branches and tracking.
+Git Collaboration Practice
 
-Your original repository's change.
-Another developer has contributed to this branch.
+Developer 1 is working on this file.
