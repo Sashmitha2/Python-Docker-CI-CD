@@ -2,4 +2,6 @@ Git Collaboration Practice
 
 Developer 1 is working on this file.
 
+Developer 1 has made another update to this file.
+
 Developer 2 has added their contribution.
