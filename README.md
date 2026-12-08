@@ -1,37 +1,61 @@
-# Git Practice 
+# Python Docker & GitHub Actions CI/CD
 
-Learning Git and GitHub for DevOps.
+A hands-on DevOps practice project demonstrating Python application containerisation with Docker, automated testing, and continuous integration workflows using GitHub Actions.
 
+## Technologies Used
+- Python 3.12
+- Docker
+- Git and GitHub
+- GitHub Actions
+- YAML
 
+## Project Structure
 
-## What I am learning
+```text
+git-practice/
+├── .github/
+│   └── workflows/
+│       ├── first-workflow.yml
+│       ├── python-ci.yml
+│       └── docker-ci.yml
+├── app/
+│   ├── calculator.py
+│   └── main.py
+├── tests/
+│   └── test_calculator.py
+├── .gitignore
+├── collaboration.txt
+├── undo-practice.txt
+├── Dockerfile
+└── README.md
+```
 
-- Git repositories
-- GitHub remote repositories
-- Git push and pull
-- Git branching
-- Git commits
+## Features
+- Python calculator application.
+- Automated unit testing using `unittest`.
+- Custom `Dockerfile` using a Python 3.12 base image and configured working directory.
+- Docker image builds, container execution, lifecycle management (inspecting logs, stopping, restarting, and cleanup), and build troubleshooting.
+- Automated GitHub Actions workflows triggered on pushes and pull requests targeting `main`.
+- Git branching, pull request merges, collaboration syncs, and rollback (`git revert`) practice.
 
-## Git Branching
+## Run Locally
+Run the Python application:
+python app/main.py
 
-Learning how to create branches and merge changes.
+Run unit tests:
+python -m unittest discover -s tests
 
-- Create branches
-- Switch branches
-- Merge branches
+Build Docker image:
+docker build -t python-calculator .
 
-## Project Status
+Run Docker container:
+docker run --rm python-calculator
 
-The project is currently under development.
-The project is ready for testing.
+## Automated CI
+GitHub Actions automatically runs workflow checks and builds the Docker image when changes are pushed to `main` or a pull request targets `main`.
 
-Learning git pull and git clone.
+## Future Improvements
+Planned next steps include publishing images to Docker Hub, defining multi-container setups with Docker Compose, and deploying to AWS with monitoring.
 
-## GitHub Collaboration
-
-Learning how developers collaborate using GitHub.
-
-- Feature branches
-- Pull Requests
-- Code reviews
-- Merging changes
+## Author
+Sashmitha Jayaseelan
